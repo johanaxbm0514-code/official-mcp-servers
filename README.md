@@ -7,7 +7,7 @@
 <div align="center">
 
 # Official MCP Servers
-
+ 
 **The curated directory of official MCP servers.**<br/>
 **No unofficial forks, no abandoned projects, just servers you can trust.**
 
